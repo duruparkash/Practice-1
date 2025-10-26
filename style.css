@@ -1,0 +1,116 @@
+.bodyy{
+    background-color: rgb(0, 0, 0);
+    height: 70vh;
+    width: 100%;
+
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+.fbox{
+    border: 2px ;
+    height: 350px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(105, 105, 105, 0.9);
+    position: relative;
+    margin: 600px;
+    top: -400px;
+    
+}
+.ftext{
+    margin: 10px;
+    padding: 25px;
+    color: rgb(199, 203, 207);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+.fpara{
+    color: rgb(199, 203, 207) ;   
+    position: relative;
+    font-size: 20px;
+    
+}
+
+.sbox{
+    border: 2px ;
+    height: 350px;
+    width: 400px;
+    border-radius: 20px;
+   box-shadow: 0 0 15px rgba(105, 105, 105, 0.9);
+    position: relative;
+    margin: 402px;
+    bottom: 699px;
+    
+
+}
+.stext{
+    margin: 10px;
+    padding: 25px;
+    color: rgb(199, 203, 207);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.spara{
+    color: rgb(199, 203, 207) ;   
+    position: relative;
+    font-size: 20px;
+    
+}
+
+.sbox{
+    border: 2px ;
+    height: 350px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(105, 105, 105, 0.9);
+    position: relative;
+    margin: 402px;
+    bottom: 699px;
+}
+.tbox{
+      border: 2px ;
+    height: 350px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(105, 105, 105, 0.9);
+    position: relative;
+    margin: 850px;
+    bottom: 1900px;
+}
+.fourthbox{
+    border: 2px ;
+    height: 350px;
+    width: 400px;
+    border-radius: 20px;
+   box-shadow: 0 0 15px rgba(105, 105, 105, 0.9);
+    position: relative;
+    margin: -30px;
+    bottom: 2680px;
+    text-align: left;
+}
+.fifthbox{
+    border: 2px ;
+    height: 350px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(105, 105, 105, 0.9);
+    position: relative;
+    margin: 400px;
+    bottom: 3400px;
+    text-align: left;
+}
+.sixthbox{
+border: 2px ;
+    height: 350px;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(105, 105, 105, 0.9);
+    position: relative;
+    margin: 850px;
+    bottom: 4600px;
+    text-align: left;
+}
